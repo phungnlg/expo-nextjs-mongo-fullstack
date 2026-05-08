@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "fullstack-mobile",
+    "slug": "fullstack-mobile",
+    "scheme": "fullstack",
+    "version": "0.1.0",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": { "bundleIdentifier": "com.phungnlg.fullstack" },
+    "android": { "package": "com.phungnlg.fullstack" },
+    "plugins": ["expo-router"]
+  }
+}

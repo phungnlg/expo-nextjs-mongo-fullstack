@@ -1,0 +1,10 @@
+{
+  "name": "expo-nextjs-mongo-fullstack",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "lint": "tsc -b"
+  },
+  "packageManager": "pnpm@9.12.0"
+}
